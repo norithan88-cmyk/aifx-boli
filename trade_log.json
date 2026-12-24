@@ -155,6 +155,19 @@
       "closed_at_utc": "2026-11-30T22:51:13.002358+00:00",
       "closed_price": 159.553,
       "pips": -16.4
+    },
+    {
+      "id": "2026-12-24T07:56:46.617677+00:00",
+      "opened_at_utc": "2026-12-24T07:56:46.617677+00:00",
+      "bias": "BUY",
+      "entry": 161.914,
+      "take_profit": 161.951,
+      "stop_loss": 161.847,
+      "confidence": 89,
+      "status": "OPEN",
+      "closed_at_utc": null,
+      "closed_price": null,
+      "pips": null
     }
   ],
   "stats": {
@@ -167,5 +180,5 @@
     "profit_factor": 1.88,
     "total_pips": 146.5
   },
-  "updated_at_utc": "2026-12-24T01:50:37.444341+00:00"
+  "updated_at_utc": "2026-12-24T07:56:46.617677+00:00"
 }
