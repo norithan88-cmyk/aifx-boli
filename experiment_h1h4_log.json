@@ -101,6 +101,16 @@
           "status": "LOSS",
           "closed_at_utc": "2026-11-30T22:51:15.736631+00:00",
           "pips": -16.3
+        },
+        {
+          "opened_at_utc": "2026-12-24T07:56:48.968256+00:00",
+          "bias": "BUY",
+          "entry": 161.914,
+          "take_profit": 161.951,
+          "stop_loss": 161.847,
+          "status": "OPEN",
+          "closed_at_utc": null,
+          "pips": null
         }
       ],
       "stats": {
@@ -376,5 +386,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-12-24T01:50:40.071112+00:00"
+  "updated_at_utc": "2026-12-24T07:56:48.968256+00:00"
 }
