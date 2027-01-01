@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T10:11:16.718592+00:00",
+  "generated_at_utc": "2027-01-01T18:12:39.934930+00:00",
   "pair": "USD/JPY（ボリンジャーバンド版）",
   "latest_price": 162.55,
   "day_change_pct": 0.0,
@@ -28,20 +28,20 @@
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": -1.02,
+      "position_sigma": 0.0,
       "momentum": "FLAT",
-      "mid": 162.727,
-      "upper": 163.075,
-      "lower": 162.38
+      "mid": 162.55,
+      "upper": 162.55,
+      "lower": 162.55
     },
     {
       "key": "h4",
       "label": "4時間足",
-      "position_sigma": -0.09,
+      "position_sigma": -0.06,
       "momentum": "FLAT",
-      "mid": 162.568,
-      "upper": 162.959,
-      "lower": 162.177
+      "mid": 162.561,
+      "upper": 162.938,
+      "lower": 162.185
     }
   ],
   "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
